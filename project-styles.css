@@ -68,6 +68,7 @@ body {
 .container {
     display:flex;
     margin-bottom: 50px;
+    min-height:90vh;
 }
   
 .column-left {
