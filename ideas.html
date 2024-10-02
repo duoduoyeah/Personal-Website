@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="course-styles.css" />
+    <title>Personal Website</title>
+</head>
+
+<body>
+    <heaedr id="header">
+        <nav id="navbar">
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="ideas.html" class="nav-link">Ideas</a></li>
+                <li><a href="publication.html" class="nav-link">Publication</a></li>
+            </ul>
+        </nav>
+    </heaedr>
+
+    <div class="container">
+
+        <div class="column-left">
+            <div class="personal_image">
+                <a href="lshiyuan.html">
+                <img  id="personal_image" src="image.jpeg" alt="Personal Portrait">
+                </a>
+            </div>
+            
+            <ul id="name">
+                <li><a id="name name1"><strong><a href="lshiyuan.html" class="name1">Shiyuan Li</a></strong></a></li>
+                <li><a id="name name2">（李世元）</a></li>
+                <li><a id="others">Computer Science</a></li>
+                <li><a id="others">Oregon State University</a></li>
+                <li><a href="" id="contact">Email</a></li>
+                <li><a href="" id="contact">LinkedIn</a></li>
+                <li><a href="" id="contact">Github</a></li>
+                <li><a href="cv.pdf" id="contact">CV</a></li>
+           </ul>
+        </div>
+
+        <div class="column-right">
+            <section class="main-section" id="course-reviews">
+                <h1>Course Reviews</h1>
+                
+                <ol>
+                    <li>
+                        <fieldset class="course-reviews">
+                            <h2>Under Construction</h2>
+                            <p></p>
+                        </fieldset>
+                    </li>
+                </ol>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <small>
+            <p>Copyright &copy; <span id="year"></span> Yijie Rao and Shiyuan Li. All rights reserved.</p>
+        </small>
+    </footer>
+    
+    
+    <script>
+        document.getElementById('year').innerHTML = new Date().getFullYear();
+    </script>
+
+    </body>
+    </html>

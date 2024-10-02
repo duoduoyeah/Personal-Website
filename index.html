@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="lshiyuan-styles.css" />
+    <title>Personal Website</title>
+</head>
+
+<body>
+    <heaedr id="header">
+        <nav id="navbar">
+            <ul>
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="ideas.html" class="nav-link">Ideas</a></li>
+                <li><a href="publication.html" class="nav-link">Publication</a></li>
+            </ul>
+        </nav>
+    </heaedr>
+
+    <div class="container">
+
+        <div class="column-left">
+            <div class="personal_image">
+                <a href="lshiyuan.html">
+                <img  id="personal_image" src="image.jpeg" alt="Personal Portrait">
+                </a>
+            </div>
+            
+            <ul id="name">
+                <li><a id="name name1"><strong><a href="lshiyuan.html" class="name1">Shiyuan Li</a></strong></a></li>
+                <li><a id="name name2">（李世元）</a></li>
+                <li><a id="others">Computer Science</a></li>
+                <li><a id="others">Oregon State University</a></li>
+                <li><a href="mailto:lsh@oregonstate.edu" id="contact">Email</a></li>
+                <li><a href="https://www.linkedin.com/in/shiyuan-li-07456628b/" id="contact">LinkedIn</a></li>
+                <li><a href="https://github.com/duoduoyeah" id="contact">Github</a></li>
+                <li><a href="cv.pdf" id="contact">CV</a></li>
+           </ul>
+        </div>
+
+        <div class="column-right">
+            <section id="resume" class="main- section">
+                <section class="summary">
+                    <h2>Summary</h2>
+                    <p>Passionate about modeling computer architecture and exploring applications of LLMs. Currently guided by Professor Sun at the W&M Computer Architecture Lab,  which has been an enriching and stimulating experience. One interesting thing is my previous experience in Economics.</p>
+                </section>
+            
+                <section class="education">
+                    <h2>Education</h2>
+                    <div class="degree">
+                        <p><strong>BS in Computer Science, 2025 (Expected)</strong></p>
+                        <p></p>
+                        <p><em>Oregon State University, OR</em></p>
+                    </div>
+                    <div class="degree">
+                        <p><strong>MS in Finance, 2025 (Expected)</strong></p>
+                        <p><em>Central University of Finance and Economics, Beijing</em></p>
+                    </div>
+                    <div class="degree">
+                        <p><strong>BS in Management, 2022</strong></p>
+                        <p><em>China University of Political Science and Law, Beijing</em></p>
+                    </div>
+                </section>
+            
+                <section class="experience">
+                    <h2>Experience</h2>
+                    <div class="job">
+                        <p><strong>Research Intern</strong></p>
+                        <p>July 2024 - Present</p>
+                        <p><em>Remote, College of William and Mary</em></p>
+                        <ul>
+                            <li>Conduct research focusing on the validation processes of advanced computer architecture simulators.</li>
+                            <li>Investigate methods to enhance the reliability and trustworthiness of simulators in practical applications.</li>
+                        </ul>
+                    </div>
+                </section>
+                
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <small>
+            <p>Copyright &copy; <span id="year"></span> Yijie Rao and Shiyuan Li. All rights reserved.</p>
+        </small>
+    </footer>
+    
+    
+    <script>
+        document.getElementById('year').innerHTML = new Date().getFullYear();
+    </script>
+
+    </body>
+    </html>
