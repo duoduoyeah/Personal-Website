@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    min-height:100vh;
+    overflow-x: hidden;
+}
+  
+#header {
+    position: fixed;
+    top:0;
+    background-color: #f7f7f7;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    z-index: 1000;
+}
+  
+#navbar {
+    display: flex;
+    margin-right: 60px;
+    height: 100%;
+}
+  
+.nav-link {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 0 10px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #78b1ef;
+}
+
+ #header ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.now {
+    text-decoration:underline;
+    font-weight: bold;
+}
+  
+#header li {
+    margin: 0 20px;
+    display: flex;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+    margin-bottom: 50px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+ 
+    padding: 20px;
+    border-radius: 5px;
+}
+
+
+h2 {
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+    color: #007BFF;
+    font-size:20px;
+}
+
+strong {
+    font-size: 1.1em;
+}
+
+
+ul li {
+    margin-bottom: 5px;
+}
+
+h1 {
+    color:#555;
+    font-family:Arial, Helvetica, sans-serif;
+    opacity:80%;
+    text-decoration: underline;
+}
+
+p{
+    font-size: 20px;
+    font-family:Arial, sans-serif;
+}
+footer {
+    background-color: #f7f7f7;
+    color: black; 
+    text-align: center;
+    padding: 20px; 
+    position: absolute; 
+    bottom: 0; 
+    height:30px;
+    width:100%;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+  }
+  
+footer p {
+    margin:auto; 
+}
+
+/* Timeline Styles */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.timeline-item {
+    padding: 10px 20px;
+    border-left: 2px solid #007BFF;
+    margin: 10px 0;
+    position: relative;
+}
+
+.timeline-date {
+    position: absolute;
+    left: -60px;
+    font-weight: bold;
+    color: #007BFF;
+}
+
+.timeline-content {
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
