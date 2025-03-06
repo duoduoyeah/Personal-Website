@@ -53,7 +53,10 @@ body {
     scroll-margin-top: 80px; 
 }
 
-
+.now {
+    text-decoration:underline;
+    font-weight: bold;
+}
 
 .container {
     display:flex;
@@ -109,9 +112,10 @@ body {
 }
 
 .column-right {
-    width: 70%;
+    width: auto;
+    max-width: 800px;
     margin-left: 30%;
-    margin-right:80px;
+    margin-right: 20%;
     margin-top:100px;
     box-sizing: border-box;
 }
@@ -220,3 +224,23 @@ footer {
 footer p {
     margin:auto; 
 }
+
+fieldset.insights {
+    border: none;
+    background: none;
+    margin: 0;
+    padding: 0;
+}
+
+fieldset.insights h2 {
+    border-bottom: none;
+}
+
+fieldset.insights h2 a {
+    text-decoration: none;
+    color: #302f37;
+}
+
+fieldset.insights h2 a:hover {
+    text-decoration: underline;
+} 
