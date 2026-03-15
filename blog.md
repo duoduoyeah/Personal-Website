@@ -1,5 +1,6 @@
 ---
 layout: home
-title: Blog
+title: Blogs
+list_title: " "
 permalink: /blog/
 ---

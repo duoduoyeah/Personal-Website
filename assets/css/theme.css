@@ -1,0 +1,101 @@
+/* Dark theme */
+[data-theme="dark"],
+[data-theme="dark"] .page-content,
+[data-theme="dark"] .wrapper {
+  background-color: #121212;
+  color: #E0E0E0;
+}
+
+[data-theme="dark"] .post-title {
+  color: #E0E0E0;
+}
+
+[data-theme="dark"] .theme-toggle {
+  color: #E0E0E0;
+}
+
+[data-theme="dark"] .site-header {
+  background-color: #0D0D0D;
+  border-top-color: #2E2E2E;
+  border-bottom-color: #2E2E2E;
+}
+
+[data-theme="dark"] .site-title,
+[data-theme="dark"] .site-title:visited {
+  color: #E0E0E0;
+}
+
+[data-theme="dark"] .site-nav .page-link {
+  color: #E0E0E0;
+}
+
+[data-theme="dark"] .site-footer {
+  background-color: #0D0D0D;
+  border-top-color: #2E2E2E;
+  color: #A0A0A0;
+}
+
+[data-theme="dark"] a {
+  color: #6690FF;
+}
+
+[data-theme="dark"] a:visited {
+  color: #B0A0D0;
+}
+
+[data-theme="dark"] a:hover {
+  color: #88AAFF;
+}
+
+[data-theme="dark"] h1, [data-theme="dark"] h2, [data-theme="dark"] h3,
+[data-theme="dark"] h4, [data-theme="dark"] h5, [data-theme="dark"] h6 {
+  color: #E0E0E0;
+}
+
+[data-theme="dark"] .post-meta {
+  color: #A0A0A0;
+}
+
+[data-theme="dark"] code {
+  background-color: #2D2D2D;
+  border-color: #3E3E3E;
+  color: #D4D4D4;
+}
+
+[data-theme="dark"] pre {
+  background-color: #2D2D2D;
+  border-color: #3E3E3E;
+}
+
+[data-theme="dark"] blockquote {
+  color: #A0A0A0;
+  border-left-color: #3A3A3A;
+}
+
+[data-theme="dark"] hr {
+  border-color: #3A3A3A;
+}
+
+[data-theme="dark"] table th,
+[data-theme="dark"] table td {
+  border-color: #3E3E3E;
+}
+
+[data-theme="dark"] table tr:nth-child(even) {
+  background-color: #1E1E1E;
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 4px 8px;
+  color: inherit;
+  vertical-align: middle;
+}
+
+.theme-toggle:hover {
+  opacity: 0.7;
+}
