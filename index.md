@@ -2,7 +2,7 @@
 layout: page
 ---
 
-I'm Shiyuan Li (李世元), advised by Prof. Bingyao Li.
+I'm Shiyuan Li (李世元), currently a non-independent researcher advised by Prof. Bingyao Li, living in CA through UCR.
 
 I'm currently working on making language model decoding in parallel.
 
