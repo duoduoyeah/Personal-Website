@@ -7,5 +7,5 @@ The Inital point we try to make the Language Model generate more than 1 token pe
 
 There are two means stuff:
 
-1. do normal ar model has pre-schedule for the tokens of later position?
+1. do normal ar model has pre-schedule for the tokens of later position? If so, how far can it pre-schedule? a sentence far or directly to the end?
 2. what block-diffusion like parallel model could give out at one specific step?

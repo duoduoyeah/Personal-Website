@@ -3,4 +3,6 @@ description: ""
 baseurl: "/Personal-Website"
 url: "https://duoduoyeah.github.io"
 
+include: [_pages]
+
 theme: minima
