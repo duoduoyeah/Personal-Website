@@ -6,7 +6,8 @@ permalink: /publications/
 
 ## Line-Coupled Language Model
 
-**Shiyuan Li**, Shaorong Zhang, Zhaorui Yang, Qian Zhang, Greg Ver Steeg, Bingyao Li<br>
+**Shiyuan Li**<sup>*</sup>, Shaorong Zhang<sup>*</sup>, Zhaorui Yang, Qian Zhang, Greg Ver Steeg, Bingyao Li<br>
+<sup>*</sup>Equal contribution<br>
 EACL 2027 Main Conference<br>
 [\[GitHub\]](https://github.com/duoduoyeah/lclm) [\[Website\]](https://duoduoyeah.github.io/lclm-project-page/) [\[arXiv\]](https://arxiv.org/abs/2609.07129)
 
