@@ -18,8 +18,8 @@ Source for [duoduoyeah.github.io/Personal-Website](https://duoduoyeah.github.io/
 _config.yml            site config
 _layouts/home.html     post-list layout
 _includes/             head + header partials (theme toggle lives here)
-_pages/                top-level pages (index, blog)
-_drafts/               work-in-progress posts (previewed with --drafts, not published)
+_pages/                top-level pages (index, publications)
+_drafts/               writing drafts excluded from the site
 _posts/                dated blog posts (created when a draft is ready to ship)
 assets/css/theme.css   dark-mode overrides
 ```
@@ -28,5 +28,5 @@ assets/css/theme.css   dark-mode overrides
 
 ```bash
 bundle install
-bundle exec jekyll serve --drafts
+bundle exec jekyll serve
 ```
