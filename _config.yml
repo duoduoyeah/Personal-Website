@@ -4,5 +4,6 @@ baseurl: "/Personal-Website"
 url: "https://duoduoyeah.github.io"
 
 include: [_pages]
+exclude: [cmd.md, _drafts]
 
 theme: minima
