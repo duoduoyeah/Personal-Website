@@ -1,0 +1,5 @@
+# The Cloudflare site lives at the domain root. Keep the GitHub Pages preview
+# under /Personal-Website/ by using this override only for Cloudflare builds.
+url: "https://duoduoyeah.com"
+baseurl: ""
+repository: duoduoyeah/Personal-Website

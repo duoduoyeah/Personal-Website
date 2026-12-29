@@ -1,0 +1,10 @@
+{
+  "name": "duoduoyeah",
+  "compatibility_date": "2026-12-17",
+  "build": {
+    "command": "JEKYLL_ENV=production bundle exec jekyll build --config _config.yml,_config.cloudflare.yml"
+  },
+  "assets": {
+    "directory": "./_site"
+  }
+}
