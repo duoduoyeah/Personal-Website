@@ -16,4 +16,4 @@ EACL 2027 Main Conference<br>
 Shaorong Zhang<sup>*</sup>, **Shiyuan Li**<sup>*</sup>, Longxuan Yu, Greg Ver Steeg<br>
 <sup>*</sup>Equal contribution<br>
 Accepted at ICLR 2027<br>
-[\[OpenReview\]](https://openreview.net/forum?id=xakjdUSQA4) [\[arXiv\]](https://arxiv.org/abs/2610.23951)
+[\[OpenReview\]](https://openreview.net/forum?id=xakjdUSQA4) [\[Website\]](https://szhan311.github.io/latlm-page/) [\[arXiv\]](https://arxiv.org/abs/2610.23951)
