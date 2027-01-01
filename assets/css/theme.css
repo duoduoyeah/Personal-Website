@@ -114,3 +114,23 @@
 .theme-toggle:hover {
   opacity: 0.7;
 }
+
+#rtvlm {
+  margin-top: 1.5rem;
+}
+
+#rtvlm img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  cursor: zoom-in;
+}
+
+#rtvlm figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 1rem;
+  margin-top: 8px;
+}
